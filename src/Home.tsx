@@ -25,7 +25,7 @@ const renderCursors = (users: any) => {
 }
 
 const Home = ({ username }: { username: string }) => {
-    const WS_URL = 'ws://live-cursor-app-nkds-backend.onrender.com' // 'ws://localhost:8000';
+    const WS_URL = 'wss://live-cursor-app-nkds-backend.onrender.com' // 'ws://localhost:8000';
     const { sendJsonMessage, lastJsonMessage } = useWebSocket(WS_URL, {
         queryParams: { username }
     });
